@@ -1,0 +1,2 @@
+# Welcome to the IHBH wiki!
+**IHBH**(I Hate Being Healthy) is an **EXTREMELY** simplistic and easy to use application to track what you've been eating. To help track my eating habits & to learn(very roughly) about PHP and MySQL, this application was born. I've updated it almost daily since its conception(07/15/16), and I will continue to make minor & major changes over time.
